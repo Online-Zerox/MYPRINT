@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/cron/purge-files", "schedule": "0 2 * * *" }
+  ]
+}

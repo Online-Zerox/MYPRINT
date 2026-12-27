@@ -1,0 +1,403 @@
+{
+  "provider": "nominatim",
+  "generatedAt": "2026-12-03T03:11:14.173Z",
+  "shops": [
+    {
+      "name": "SUN XEROX",
+      "address": "26/56, opp. A V Theater, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "Naveen Mobiles & Xerox Shop",
+      "address": "CK Srinivasa Rao St, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "I Print Xerox",
+      "address": "Kandasamy Vathiyar St, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "KRISH XEROX & STATIONERY",
+      "address": "3/295A, Krishnagiri Main Road (Pachamuthu College Bus Stop), Muthupatti, Nallanahalli, Tamil Nadu 636801",
+      "area": "Nallanahalli",
+      "city": null,
+      "pincode": "636801",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "bracketed landmark + city",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 4,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "RAJESH XEROX",
+      "address": "No. 1, Basement, P.N. Towers, Kandasamy Vathiyar St, opp. Canara Bank, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "Devi Sri Xerox",
+      "address": "Erikarai Road, Pidamaneri Rd, V G Palayam, Dharmapuri, Tamil Nadu 636701",
+      "area": "V G Palayam",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "Sri Sivasakthi Xerox",
+      "address": "Broker Office, Santhai Pettai Road, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "VEL STUDIO",
+      "address": "Opp. Collectorate, Dharmapuri, Virupakshipuram, Tamil Nadu 636705",
+      "area": "Virupakshipuram",
+      "city": null,
+      "pincode": "636705",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "Surya Press",
+      "address": "1st Floor, 14A, P.R. Sundaram Street, opp. Town School, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    },
+    {
+      "name": "ishwarya graphics",
+      "address": "5-A Narasimma, Arumuga Achari St, near Town BSNL Office Back Side, Dharmapuri, Tamil Nadu 636701",
+      "area": "Dharmapuri",
+      "city": null,
+      "pincode": "636701",
+      "latitude": null,
+      "longitude": null,
+      "matchedAddress": null,
+      "postcode": null,
+      "confidence": null,
+      "successfulAttempt": null,
+      "attemptsTried": [
+        {
+          "number": 1,
+          "label": "full address",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 2,
+          "label": "shop name + area + pincode",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        },
+        {
+          "number": 3,
+          "label": "address without house number/bracketed text",
+          "resultCount": 0,
+          "acceptableCount": 0,
+          "preciseMatch": false
+        }
+      ],
+      "distanceFromDharmapuriKm": null,
+      "needsManualPin": true,
+      "manualPinReason": "No matching result"
+    }
+  ]
+}
